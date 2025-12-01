@@ -1,6 +1,6 @@
 # Sound Library for BSDs
 
-Sound Library for BSDs
+Sound Library for BSDs devel branch is for C++
 
 # Lisans
 
